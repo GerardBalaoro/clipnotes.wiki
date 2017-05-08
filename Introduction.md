@@ -10,7 +10,7 @@ Take notes smartly with **ClipNotes**.
 
 _Screenshot:_
 
-![Screenshot.png](Screenshot.png)
+![Screenshot](https://raw.githubusercontent.com/wiki/GerardBalaoro/clipnotes/Screenshot.png)
 
 ### Credits
 
