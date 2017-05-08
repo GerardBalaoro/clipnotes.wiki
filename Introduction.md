@@ -10,7 +10,7 @@ Take notes smartly with **ClipNotes**.
 
 _Screenshot:_
 
-![Screenshot1.png](Home_Screenshot1.png)
+![Screenshot.png](Screenshot.png)
 
 ### Credits
 
